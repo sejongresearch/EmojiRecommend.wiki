@@ -6,8 +6,8 @@ Emoji Multi-Classification을 주제로 데이터 수집 및 전처리, 모델 �
 자세한 사항은 wiki 목록을 참고해주시길 바랍니다.
 
 ## English Sub Ver.
-This Wiki was created for the 2019-1 AI Tum Project at Sejong University.<br>
+This Wiki was created for the 2019-1 AI Term Project at Sejong University.<br>
 Under the theme of Emoji Multi-Classification, The project focused on data collection and pre-processing, model implementation and UI.<br><br>
 This Wiki describes the project's theme, Emoji Multi-Classification. <br>
-The project has been prepared based on the analysis process and solutions.<br>(br)]
+The project has been prepared based on the analysis process and solutions.<br><br>
 For more information, Please refer to the wiki list.
