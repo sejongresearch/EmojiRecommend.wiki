@@ -1,1 +1,1 @@
-Welcome to the ArtificialIntelligence wiki!
+✨Welcome to the Artificial Intelligence wiki!✨
