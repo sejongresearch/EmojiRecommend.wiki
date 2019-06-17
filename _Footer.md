@@ -1,4 +1,4 @@
-# Introduction to term Project: Emoji Multi-Classification
+# Introduction to Term Project: Emoji Multi-Classification
 이 Wiki는 세종대학교 2019-1 인공지능 텀프로젝트를 위해 생성되었습니다.<br>
 Emoji Multi-Classification을 주제로 데이터 수집 및 전처리, 모델 구현과 UI에 초점을 두고 프로젝트를 진행하였습니다.<br><br>
 본 Wiki는 프로젝트의 주제인 Emoji Multi-Classification에 대해 설명하고,<br>
