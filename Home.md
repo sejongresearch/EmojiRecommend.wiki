@@ -1,1 +1,1 @@
-✨Welcome to the Artificial Intelligence wiki!✨
+✨Welcome to the Emoji Recommend wiki!✨
